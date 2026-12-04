@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>코치 강의실 | 자기주도학습 코치 양성과정 · 연길</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="자기주도학습 코치 양성과정(연길) 참여 코치 전용 강의실입니다.">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<style>
+:root{
+  --text:#333; --head:#222; --sub:#666; --muted:#999; --line:#e1e1e1; --line2:#ccc;
+  --bg2:#f5f5f5; --dark:#333;
+  --yellow:#fed86b; --green-d:#6f8200; --orange:#f78900; --red:#c0392b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,"Noto Sans KR","Noto Sans CJK KR","Microsoft YaHei","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:15px;color:var(--text);background:var(--bg2);line-height:1.7;word-break:keep-all;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 30px;width:100%}
+
+.hd{background:#fff;border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.hd .logo img{height:38px;width:auto}
+.hd nav{display:flex;gap:28px;font-size:15px;font-weight:500;color:var(--head)}
+.hd nav a:hover{color:var(--orange)}
+
+.band{background:var(--yellow)}
+.band .wrap{padding-top:44px;padding-bottom:44px}
+.band .gen{font-size:13px;font-weight:700;letter-spacing:.2em;color:#8a6d12}
+.band h1{margin-top:6px;font-size:34px;font-weight:700;color:var(--head);letter-spacing:-.02em}
+.band p{margin-top:8px;font-size:16px;color:#3b3526;font-weight:300}
+
+main{flex:1;padding:50px 0 80px}
+.grid{display:grid;grid-template-columns:1fr 360px;gap:30px;align-items:start}
+.panel{background:#fff;border-top:2px solid var(--head);padding:36px 38px 40px}
+.panel h2{font-size:22px;font-weight:700;color:var(--head)}
+.panel .lead{margin-top:8px;font-size:14.5px;color:var(--sub)}
+.field{margin-top:22px}
+.field label{display:block;font-size:14px;font-weight:500;color:var(--head);margin-bottom:6px}
+.field input{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1px solid var(--line2);border-radius:0;background:#fff;color:var(--text)}
+.field input:focus{outline:none;border-color:var(--head)}
+.field small{display:block;margin-top:6px;font-size:13px;color:var(--muted)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.agree{display:flex;gap:10px;align-items:flex-start;margin-top:20px;font-size:13.5px;color:var(--sub)}
+.agree input{margin-top:4px;width:16px;height:16px;flex:none}
+.go{width:100%;margin-top:22px;height:56px;border:0;background:var(--dark);color:#fff;font:inherit;font-size:16px;font-weight:500;cursor:pointer;transition:background .2s}
+.go:hover{background:#000}
+.go[disabled]{background:#999;cursor:wait}
+
+.msg{margin-top:20px;padding:16px 18px;font-size:14.5px;line-height:1.75;display:none}
+.msg.err{display:block;background:#fdf0ee;border-left:3px solid var(--red);color:#7a2a20}
+.msg.info{display:block;background:#fff7dc;border-left:3px solid var(--orange);color:#5d4a10}
+
+.done{display:none}
+.done.on{display:block}
+.done .who{font-size:15px;color:var(--sub)}
+.done h2{margin-top:4px}
+.open{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:22px;height:60px;background:var(--yellow);color:var(--head);font-size:17px;font-weight:700;transition:background .2s}
+.open:hover{background:#fbb500}
+.open svg{width:24px;height:24px}
+.steps{margin-top:26px;border-top:1px solid var(--line)}
+.steps li{list-style:none;display:grid;grid-template-columns:28px 1fr;padding:13px 0;border-bottom:1px solid var(--line);font-size:14.5px;color:var(--text)}
+.steps li b{font-weight:700;color:var(--orange)}
+.again{margin-top:18px;background:none;border:0;font:inherit;font-size:13.5px;color:var(--sub);text-decoration:underline;cursor:pointer}
+
+aside .box{background:#fff;padding:26px 26px 24px;border:1px solid var(--line)}
+aside .box + .box{margin-top:14px}
+aside h3{font-size:16px;font-weight:700;color:var(--head)}
+aside ul{margin-top:10px}
+aside li{list-style:none;position:relative;padding:5px 0 5px 14px;font-size:14px;color:var(--sub)}
+aside li::before{content:"";position:absolute;left:0;top:15px;width:5px;height:1px;background:var(--sub)}
+aside .tel{display:block;margin-top:10px;font-size:20px;font-weight:300;color:var(--head)}
+aside code{font-family:inherit;background:var(--bg2);padding:1px 6px;font-size:13px;color:var(--head)}
+
+footer{background:#fff;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer .wrap{padding-top:22px;padding-bottom:26px}
+
+.player{position:relative;padding-top:75%;background:#111;margin-top:18px}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.now{margin-top:16px;font-size:15px;color:var(--sub)}
+.now b{color:var(--head);font-weight:700}
+.list{margin-top:26px;border-top:1px solid var(--line)}
+.list button{display:grid;grid-template-columns:64px 1fr auto;align-items:center;width:100%;padding:15px 4px;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;font-size:15px;color:var(--text);text-align:left;cursor:pointer}
+.list button:hover{background:var(--bg2)}
+.list button b{font-weight:700;color:var(--head)}
+.list button span.d{font-size:13px;color:var(--muted)}
+.list button.on{background:#fff7dc}
+.list button.on b{color:var(--orange)}
+.list button[disabled]{cursor:default;color:var(--muted)}
+.list button[disabled]:hover{background:none}
+.list button[disabled] b{color:var(--muted);font-weight:500}
+
+.list h4{margin-top:22px;padding:0 4px 8px;font-size:13px;font-weight:700;letter-spacing:.08em;color:#8a6d12;border-bottom:1px solid var(--line)}
+.list h4:first-child{margin-top:0}
+.list button{grid-template-columns:44px 1fr auto}
+.player{padding-top:56.25%}
+.warn{display:none;margin-top:14px;padding:14px 16px;font-size:14px;line-height:1.7;background:#fff7dc;border-left:3px solid var(--orange);color:#5d4a10}
+.warn.on{display:block}
+@media (max-width:900px){
+  .grid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .hd .wrap{height:64px}
+  .hd .logo img{height:32px}
+  .hd nav{gap:16px;font-size:14px}
+  .hd nav a.home{display:none}
+  .band .wrap{padding-top:32px;padding-bottom:32px}
+  .band h1{font-size:27px}
+  .band p{font-size:15px}
+  main{padding:28px 0 60px}
+  .panel{padding:26px 20px 30px}
+  .panel h2{font-size:20px}
+}
+</style>
+</head>
+<body>
+
+<header class="hd">
+  <div class="wrap">
+    <a href="/" class="logo" aria-label="(주)한국인재연구소 홈"><img src="/assets/logo.png" alt="(주)한국인재연구소"></a>
+    <nav><a href="/" class="home">한국인재연구소</a></nav>
+  </div>
+</header>
+
+<div class="band">
+  <div class="wrap">
+    <div class="gen">자기주도학습 코치 양성과정 · 연길</div>
+    <h1>코치 강의실</h1>
+    <p>과정에 참여하는 코치님들께서 강의 영상을 보시는 곳입니다.</p>
+  </div>
+</div>
+
+<main>
+  <div class="wrap grid">
+    <section class="panel">
+      <!-- 1단계: 입장 -->
+      <form id="form" novalidate>
+        <h2>강의실 입장</h2>
+        <p class="lead">이름과 안내받으신 입장 코드를 입력해 주세요.</p>
+        <div class="field">
+          <label for="name">이름</label>
+          <input id="name" name="name" autocomplete="name" required placeholder="예) 김영희">
+        </div>
+        <div class="field">
+          <label for="code">입장 코드</label>
+          <input id="code" name="code" autocomplete="off" autocapitalize="off" spellcheck="false" required placeholder="단체방에서 안내받은 코드">
+          <small>코드를 모르시면 과정 담당자에게 문의해 주세요.</small>
+        </div>
+        <div class="hp" aria-hidden="true"><label>웹사이트<input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <label class="agree"><input type="checkbox" id="agree" required> <span>입력한 이름을 출석·시청 기록(접속·재생 진도)에만 사용하는 데 동의합니다.</span></label>
+        <button class="go" id="go" type="submit">강의실 들어가기</button>
+        <div class="msg" id="msg" role="status" aria-live="polite"></div>
+      </form>
+
+      <!-- 2단계: 영상 -->
+      <div class="done" id="done">
+        <p class="who" id="who"></p>
+        <h2 id="vtitle">강의 영상</h2>
+        <div class="player" id="player"></div>
+        <div class="warn" id="warn">영상이 열리지 않으면 영상 서버(Vimeo)에 연결되지 않는 상태일 수 있습니다. 와이파이·데이터를 바꿔 보시거나, 쓰시는 VPN이 있다면 켠 뒤 새로고침해 주세요. 그래도 안 되면 과정 담당자에게 알려 주세요.</div>
+        <p class="now" id="now"></p>
+        <div class="list" id="list"></div>
+        <button class="again" id="again" type="button">다른 이름으로 다시 입장</button>
+      </div>
+    </section>
+
+    <aside>
+      <div class="box">
+        <h3>이용 안내</h3>
+        <ul>
+          <li>한 번 입장하면 같은 기기에서는 다음부터 바로 열립니다.</li>
+          <li>강의 영상은 과정 일정에 맞춰 차례로 올라옵니다.</li>
+          <li>휴대폰은 가로로 돌리면 크게 볼 수 있습니다.</li>
+          <li>영상은 이 페이지에서만 재생되며, 과정 참여자 외 공유는 삼가 주세요.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>올라온 강의</h3>
+        <ul>
+          <li>2026년 12월 1일(화)~2일(수) 연길 현장 강의 — 인사·서론과 1~8단원</li>
+          <li>다음 강의는 일정에 맞춰 이어서 올라옵니다.</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">운영 주식회사 한국인재연구소 &nbsp;|&nbsp; 협력 사단법인 티움 &nbsp;|&nbsp; 과정 참여자 전용 페이지</div>
+</footer>
+
+<script>
+(function(){
+  var ENDPOINT = '/yanji/api';          // Cloudflare Pages Function(functions/yanji/api.js) — 중국에서도 열리는 같은 도메인
+  var KEY = 'yanji-coach';
+  var COURSES = [];   // 묶음 순서는 영상 목록에 나온 순서
+  var LOCAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+
+  var form=document.getElementById('form'), go=document.getElementById('go'), msg=document.getElementById('msg'),
+      done=document.getElementById('done'), who=document.getElementById('who'), player=document.getElementById('player'),
+      list=document.getElementById('list'), vtitle=document.getElementById('vtitle'), now=document.getElementById('now'),
+      warn=document.getElementById('warn'),
+      nameEl=document.getElementById('name'), codeEl=document.getElementById('code'), agreeEl=document.getElementById('agree');
+
+  var TEXT = {
+    bad_code: '입장 코드가 맞지 않습니다. 안내받으신 코드를 다시 확인해 주세요.',
+    bad_input: '이름을 정확히 입력해 주세요.',
+    network: '연결이 원활하지 않습니다. 잠시 후 다시 시도해 주세요.'
+  };
+  function show(type, html){ msg.className='msg '+type; msg.innerHTML=html; }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+  function call(payload){
+    // 로컬 미리보기 전용 가짜 응답: ?mock=ok | empty | bad_code
+    var mock = LOCAL && (new URLSearchParams(location.search).get('mock') || 'ok');
+    if (mock) return new Promise(function(res){ setTimeout(function(){
+      if (payload.action==='watch') return res({ok:true});
+      if (mock==='bad_code') return res({ok:false,code:'bad_code'});
+      res({ok:true, name:payload.name, videos: mock==='empty' ? [] : [
+        {no:1,course:'공통',title:'자기주도학습과 코칭의 이해',date:'2026-11-28',vimeo:'76979871'},
+        {no:2,course:'공통',title:'코칭 대화의 기본기',date:'2026-11-28',vimeo:'76979871'},
+        {no:3,course:'셀공 플래닝',title:'셀공 플래닝 1',date:'2026-11-29',vimeo:'76979871'}]});
+    }, 400); });
+    return fetch(ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload)})
+      .then(function(r){ return r.json(); });
+  }
+
+  // ── Vimeo 플레이어 API는 입장 뒤에 불러옴(막혀 있어도 페이지는 뜨도록) ──
+  var apiState = 0, apiWait = [];
+  function loadApi(cb){
+    if (window.Vimeo && Vimeo.Player) return cb(true);
+    apiWait.push(cb);
+    if (apiState) return; apiState = 1;
+    var s = document.createElement('script'); s.src = 'https://player.vimeo.com/api/player.js'; s.async = true;
+    var t = setTimeout(function(){ flush(false); }, 10000);
+    s.onload = function(){ clearTimeout(t); flush(true); };
+    s.onerror = function(){ clearTimeout(t); flush(false); };
+    document.head.appendChild(s);
+  }
+  function flush(ok){ apiState = ok ? 2 : 0; var w = apiWait; apiWait = []; w.forEach(function(f){ f(ok); }); }
+
+  // ── 시청 진도 보고: 재생 시작·25/50/75/100%·멈춤·5분마다·페이지를 떠날 때 ──
+  var me=null, st=null;
+  function report(ev, beacon){
+    if (!me || !st || (!st.unsent && ev!=='play' && ev!=='progress')) return;
+    var body = JSON.stringify({action:'watch', name:me.name, code:me.code, video:st.no, ev:ev, pct:st.max, sec:Math.round(st.unsent)});
+    st.unsent = 0;
+    if (LOCAL) { console.log('[watch]', body); return; }
+    try {
+      if (beacon && navigator.sendBeacon) navigator.sendBeacon(ENDPOINT, new Blob([body], {type:'application/json'}));
+      else fetch(ENDPOINT, {method:'POST', keepalive:true, headers:{'Content-Type':'application/json'}, body:body}).catch(function(){});
+    } catch(e){}
+  }
+  function track(iframe, no){
+    if (st) report('leave');
+    st = {no:no, max:0, unsent:0, lastT:null, played:false, marks:{}};
+    var mine = st;
+    loadApi(function(ok){
+      if (st !== mine) return;
+      if (!ok) { warn.classList.add('on'); return; }
+      var vp = new Vimeo.Player(iframe);
+      vp.ready().then(function(){ warn.classList.remove('on'); }).catch(function(){ warn.classList.add('on'); });
+      vp.on('play', function(){ mine.lastT=null; if (!mine.played){ mine.played=true; if (st===mine) report('play'); } });
+      vp.on('timeupdate', function(d){
+        if (st !== mine) return;
+        if (st.lastT!==null){ var dt=d.seconds-st.lastT; if (dt>0 && dt<=2) st.unsent+=dt; }
+        st.lastT = d.seconds;
+        var pct = Math.floor((d.percent||0)*100);
+        if (pct > st.max) st.max = pct;
+        var m = Math.floor(pct/25)*25;
+        if (m>0 && !st.marks[m]) { st.marks[m]=1; report('progress'); }
+        else if (st.unsent >= 300) report('tick');
+      });
+      vp.on('pause', function(){ if (st!==mine) return; st.lastT=null; if (st.unsent >= 20) report('pause'); });
+      vp.on('ended', function(){ if (st!==mine) return; st.max=100; if (!st.marks[100]) { st.marks[100]=1; report('progress'); } });
+    });
+    // 플레이어 자체가 10초 안에 안 뜨면 안내 표시
+    setTimeout(function(){ if (st===mine && apiState!==2) warn.classList.add('on'); }, 10000);
+  }
+  document.addEventListener('visibilitychange', function(){ if (document.visibilityState==='hidden') report('leave', true); });
+  window.addEventListener('pagehide', function(){ report('leave', true); });
+
+  function vimeoSrc(id){
+    var p = String(id).split('/'), q = 'badge=0&autopause=0&dnt=1&playsinline=1';
+    if (p[1]) q = 'h=' + encodeURIComponent(p[1]) + '&' + q;
+    return 'https://player.vimeo.com/video/' + encodeURIComponent(p[0]) + '?' + q;
+  }
+  function play(v){
+    vtitle.textContent = v.title;
+    now.innerHTML = '<b>' + esc(v.course) + '</b> · ' + esc(v.date || '');
+    warn.classList.remove('on');
+    player.innerHTML = '<iframe src="' + vimeoSrc(v.vimeo).replace(/&/g,'&amp;') + '" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media" ' +
+      'allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="' + esc(v.title) + '"></iframe>';
+    [].forEach.call(list.querySelectorAll('button'), function(b){ b.classList.toggle('on', b.dataset.no == v.no); });
+    track(player.querySelector('iframe'), v.no);
+  }
+
+  function render(res){
+    who.textContent = res.name + ' 코치님, 환영합니다';
+    var vids = res.videos || [];
+    list.innerHTML = '';
+    var groups = COURSES.slice();
+    vids.forEach(function(v){ if (groups.indexOf(v.course) < 0) groups.push(v.course); });
+    groups.forEach(function(c){
+      var items = vids.filter(function(v){ return v.course === c; });
+      if (!items.length) return;
+      var h = document.createElement('h4'); h.textContent = c; list.appendChild(h);
+      items.forEach(function(v, i){
+        var b = document.createElement('button');
+        b.type='button'; b.dataset.no=v.no;
+        b.innerHTML = '<b>' + (i+1) + '</b><span>' + esc(v.title) + '</span><span class="d">보기</span>';
+        b.addEventListener('click', function(){ play(v); window.scrollTo({top:done.offsetTop-20, behavior:'smooth'}); });
+        list.appendChild(b);
+      });
+    });
+    if (vids.length) { player.style.display=''; play(vids[vids.length-1]); }
+    else { vtitle.textContent='아직 올라온 영상이 없습니다'; now.textContent='영상이 올라오면 이 페이지에서 바로 보실 수 있습니다.'; player.style.display='none'; }
+    form.style.display='none'; done.classList.add('on');
+  }
+
+  function enter(name, code, quiet){
+    go.disabled=true; go.textContent='확인 중입니다…';
+    if (!quiet) show('info','입장 코드를 확인하고 있습니다.');
+    return call({action:'enter', name:name, code:code, website:form.elements.website.value}).then(function(res){
+      if (res && res.ok) {
+        try { localStorage.setItem(KEY, JSON.stringify({name:name, code:code})); } catch(e){}
+        me = {name:name, code:code};
+        msg.className='msg'; render(res);
+      } else {
+        if (quiet && res && res.code==='bad_code') { try { localStorage.removeItem(KEY); } catch(e){} codeEl.value=''; }
+        show('err', TEXT[(res && res.code)] || TEXT.network);
+      }
+    }).catch(function(){ show('err', TEXT.network); })
+      .then(function(){ go.disabled=false; go.textContent='강의실 들어가기'; });
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name=nameEl.value.trim(), code=codeEl.value.trim();
+    if (name.replace(/\s/g,'').length<2) { show('err', TEXT.bad_input); return; }
+    if (!code) { show('err', '입장 코드를 입력해 주세요.'); return; }
+    if (!agreeEl.checked) { show('err', '기록 이용에 동의해 주셔야 강의실에 들어갈 수 있습니다.'); return; }
+    enter(name, code, false);
+  });
+
+  document.getElementById('again').addEventListener('click', function(){
+    try { localStorage.removeItem(KEY); } catch(e){}
+    report('leave'); st=null; me=null;
+    player.innerHTML=''; player.style.display=''; warn.classList.remove('on');
+    done.classList.remove('on'); form.style.display=''; nameEl.value=''; codeEl.value=''; msg.className='msg'; nameEl.focus();
+  });
+
+  try {
+    var saved=JSON.parse(localStorage.getItem(KEY)||'null');
+    if (saved && saved.name && saved.code) { nameEl.value=saved.name; codeEl.value=saved.code; agreeEl.checked=true; enter(saved.name, saved.code, true); }
+  } catch(e){}
+})();
+</script>
+</body>
+</html>
