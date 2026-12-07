@@ -21,7 +21,6 @@ import { STAFF_CODES, LOG_URL, LOG_KEY } from './_secrets.js';
 // vimeo: 영상 번호(주소 끝 숫자). Vimeo에서 '임베드 전용 + talentium.co.kr'로 설정해야 재생됨
 // 2026 연길 강의 (12.01-12.02) 폴더 — Vimeo 패밀리온더락 팀 라이브러리
 const VIDEOS = [
-  { no: 1, course: '12월 1일(화)', title: '인사', date: '2026-12-01', vimeo: '1252572673' },
   { no: 2, course: '12월 1일(화)', title: '서론', date: '2026-12-01', vimeo: '1252572674' },
   { no: 3, course: '12월 1일(화)', title: '1단원', date: '2026-12-01', vimeo: '1252572672' },
   { no: 4, course: '12월 1일(화)', title: '2단원', date: '2026-12-01', vimeo: '1252572671' },
