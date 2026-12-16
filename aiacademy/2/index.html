@@ -511,6 +511,63 @@ footer{border-top:1px solid var(--line)}
 .fbstats b{display:block;margin-top:4px;font-size:34px;font-weight:700;color:var(--green-d);letter-spacing:-.02em;line-height:1.2}
 .fbstats b span{margin-left:4px;font-size:15px;font-weight:500;color:var(--muted)}
 .srcnote{margin-top:16px;font-size:13px;color:var(--muted)}
+/* 2기 수강생 이야기 (#voices) — 어두운 띠 · 큰 숫자 · 전→후 · 후기 카드 */
+.voices{background:#26282b;color:#d9d9d9;padding:96px 0 90px}
+.voices .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--head);background:var(--yellow);padding:5px 12px}
+.voices .eyebrow i{width:8px;height:8px;border-radius:50%;background:#e2483d;box-shadow:0 0 0 0 rgba(226,72,61,.6);animation:vpulse 1.8s infinite}
+@keyframes vpulse{70%{box-shadow:0 0 0 8px rgba(226,72,61,0)}100%{box-shadow:0 0 0 0 rgba(226,72,61,0)}}
+.voices .hook{margin-top:26px;font-size:44px;line-height:1.35;font-weight:700;color:#fff;letter-spacing:-.02em;max-width:880px}
+.voices .hook em{font-style:normal;color:var(--yellow)}
+.voices .lead{margin-top:18px;font-size:18px;line-height:1.8;color:#bdbdbd;max-width:760px}
+.vstats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:54px;border-top:1px solid #45484c;border-bottom:1px solid #45484c}
+.vstats > div{padding:30px 24px 28px;border-left:1px solid #45484c}
+.vstats > div:first-child{border-left:0;padding-left:0}
+.vstats b{display:block;font-size:56px;line-height:1;font-weight:700;color:#fff;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.vstats b span{font-size:20px;font-weight:500;color:#9a9a9a;margin-left:4px;letter-spacing:0}
+.vstats small{display:block;margin-top:14px;font-size:14.5px;line-height:1.6;color:#bdbdbd}
+.vshift{margin-top:56px;display:grid;gap:10px}
+.vshift h3{font-size:15px;font-weight:700;color:var(--yellow);margin-bottom:6px}
+.vshift .row{display:grid;grid-template-columns:1fr 44px 1fr;align-items:center;background:#303236;padding:20px 24px}
+.vshift .row s{text-decoration:none;color:#9a9a9a;font-size:16px;line-height:1.6}
+.vshift .row s::before{content:"전";display:inline-block;margin-right:10px;font-size:12px;font-weight:700;color:#26282b;background:#9a9a9a;padding:1px 7px}
+.vshift .row svg{width:22px;height:22px;stroke:var(--yellow);justify-self:center}
+.vshift .row strong{color:#fff;font-size:17px;line-height:1.6;font-weight:700}
+.vshift .row strong::before{content:"후";display:inline-block;margin-right:10px;font-size:12px;font-weight:700;color:#26282b;background:var(--yellow);padding:1px 7px}
+.vquotes{margin-top:56px;columns:3;column-gap:18px}
+.vquotes blockquote{break-inside:avoid;margin:0 0 18px;background:#fff;color:var(--sub);padding:28px 26px 22px;font-size:15.5px;line-height:1.85;position:relative}
+.vquotes blockquote::before{content:"“";position:absolute;top:6px;right:18px;font-size:64px;line-height:1;color:var(--yellow);font-family:Georgia,serif}
+.vquotes blockquote b{color:var(--head);font-weight:700;background:linear-gradient(transparent 62%,rgba(254,216,107,.75) 62%)}
+.vquotes blockquote.big{font-size:18px;color:var(--head)}
+.vquotes cite{display:block;margin-top:14px;font-style:normal;font-size:13px;color:var(--muted)}
+.vquotes .tag{display:inline-block;margin-bottom:10px;font-size:12px;font-weight:700;color:var(--green-d);border:1px solid var(--green-d);padding:1px 8px}
+.voices .vnote{margin-top:6px;font-size:13px;color:#8d8d8d;line-height:1.7}
+.voices .vcta{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.voices .vcta p{font-size:20px;font-weight:700;color:#fff}
+.voices .vcta a{display:inline-block;background:var(--yellow);color:var(--head);font-weight:700;padding:14px 26px;font-size:16px}
+.voices .vcta a:hover{background:#fff}
+.voices .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.voices .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.voices .rv{opacity:1;transform:none;transition:none}.voices .eyebrow i{animation:none}}
+@media (max-width:1000px){
+  .vstats{grid-template-columns:repeat(2,1fr)}
+  .vstats > div:nth-child(3){border-left:0;padding-left:0}
+  .vstats > div:nth-child(-n+2){border-bottom:1px solid #45484c}
+  .vquotes{columns:2}
+}
+@media (max-width:640px){
+  .voices{padding:64px 0 60px}
+  .voices .hook{font-size:28px}
+  .voices .lead{font-size:16px}
+  .voices .lead br{display:none}
+  .vstats b{font-size:40px}
+  .vstats > div{padding:22px 14px 20px}
+  .vstats small{font-size:13px}
+  .vshift .row{grid-template-columns:1fr;gap:8px;padding:16px 18px}
+  .vshift .row svg{transform:rotate(90deg);justify-self:start}
+  .vquotes{columns:1}
+  .voices .vcta p{font-size:17px}
+}
+
 @media (max-width:640px){
   .fbstats{grid-template-columns:1fr}
   .fbstats div{border-right:0;padding:18px 20px}
@@ -537,7 +594,7 @@ footer{border-top:1px solid var(--line)}
   </div>
 </header>
 <nav class="mnav" id="mnav" aria-label="모바일 메뉴">
-  <a href="/">한국인재연구소 홈</a><a href="#programs">프로그램 3종</a><a href="#curriculum">커리큘럼</a><a href="#info">참가 안내</a><a href="#apply">신청 방법</a><a href="#faq">자주 묻는 질문</a><a href="/aiacademy/1/">지난 과정(1기)</a><a href="tel:01097874906" class="tel">문의 010-9787-4906</a>
+  <a href="/">한국인재연구소 홈</a><a href="#voices">2기 수강생 이야기</a><a href="#programs">프로그램 3종</a><a href="#curriculum">커리큘럼</a><a href="#info">참가 안내</a><a href="#apply">신청 방법</a><a href="#faq">자주 묻는 질문</a><a href="/aiacademy/1/">지난 과정(1기)</a><a href="tel:01097874906" class="tel">문의 010-9787-4906</a>
 </nav>
 
 <div class="loc"><div class="wrap"><a href="/">홈</a> › <a href="/#programs">프로그램</a> › <b>목회자를 위한 AI 아카데미 제2기</b></div></div>
@@ -576,6 +633,43 @@ footer{border-top:1px solid var(--line)}
       <div><small>녹화본</small><b>24시간 이내</b><span>각 회차 종료 후 제공</span></div>
     </div>
   </div>
+
+
+  <!-- 2기 수강생 이야기: 피드백 설문(1강 응답 7명·2강 응답 1명, 2026-12-16 집계). 새 응답이 오면 숫자·후기만 바꾸면 됩니다 -->
+  <section class="voices" id="voices">
+    <div class="wrap">
+      <span class="eyebrow rv"><i></i>2기 진행 중 · 수강생 설문에서</span>
+      <p class="hook rv">“그동안 저는 <em>바다에 돌을 던지는 수준</em>으로 <br>AI를 쓰고 있었구나.”</p>
+      <p class="lead rv">2기 1강이 끝나고 여러 분이 같은 말을 남기셨습니다. <br>“AI를 너무 얕게 쓰고 있었다.” 그리고 그 자리에서 바로 써 보셨습니다.</p>
+
+      <div class="vstats rv">
+        <div><b data-count="4.7" data-dec="1">4.7<span>/ 5</span></b><small>1강 만족도</small></div>
+        <div><b data-count="4.9" data-dec="1">4.9<span>/ 5</span></b><small>동료 목사님께 추천할 마음</small></div>
+        <div><b data-count="7" data-dec="0">7<span>/ 7명</span></b><small>“이번 주 사역에 바로 써 볼 수 있겠다” (4~5점)</small></div>
+        <div><b data-count="6" data-dec="0">6<span>/ 7명</span></b><small>실습을 끝까지 따라 해 문서를 완성 (강의 중·녹화본)</small></div>
+      </div>
+
+      <div class="vshift">
+        <h3 class="rv">1강 한 번으로 달라진 것</h3>
+        <div class="row rv"><s>간단한 질문을 하고 답을 듣는 데만 쓰던 AI</s><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><strong>페르소나 · 맥락 · 요청 · 검증으로 일을 맡기는 AI</strong></div>
+        <div class="row rv"><s>캔바 · 클로드 · 교적 프로그램을 따로따로</s><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><strong>한 흐름으로 이어서, 짧은 시간에 여러 결과물</strong></div>
+        <div class="row rv"><s>주보 · 공문 · 보고서에 묶여 있던 시간</s><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><strong>“남은 시간에 심방과 기도를 더 할 수 있을 것 같습니다”</strong></div>
+      </div>
+
+      <div class="vquotes">
+        <blockquote class="big rv"><span class="tag">1강 · 바로 써 본 날</span><br>“대표님 강의를 듣고 그동안 저는 <b>바다에 돌을 던지는 수준으로 AI를 사용했구나</b>라는 것을 알았습니다. … 실습 강의가 끝난 후 곧바로 적용해서 클로드를 통해 교회 사역 보고서를 만들어 보았습니다. <b>아주 멋진 사역 보고서가 나왔네요.</b>”<cite>— 2기 수강생</cite></blockquote>
+        <blockquote class="rv">“간단한 질문을 하고 답변을 듣는 데에만 AI를 사용했는데, <b>페르소나, 맥락, 요청, 검증을 활용하니 훨씬 더 좋은 결과물</b>을 얻게 되었습니다. … <b>남은 시간에 심방과 기도를 더 할 수 있을 것 같아</b> 기대가 됩니다.”<cite>— 2기 수강생</cite></blockquote>
+        <blockquote class="rv">“AI 사용에 <b>새로운 지평을 열어 준 강의</b>였습니다. … 캔바, 클로드 다 따로 사용하고 있었는데 <b>클로드가 연결 AI 역할을 해서 빠른 시간 안에 많은 결과물</b>을 창출할 수 있다는 사실을 알게 되어 너무 놀랍고 감사했네요.”<cite>— 2기 수강생</cite></blockquote>
+        <blockquote class="rv">“기존에 AI와 교적 프로그램 등을 따로따로 사용하면서 복잡함이 있었는데, <b>일치시킬 수 있는 좋은 툴</b>을 얻은 것 같아서 좋았습니다!”<cite>— 2기 수강생</cite></blockquote>
+        <blockquote class="rv">“AI 시대 청소년들의 상황을 알려 주셔서 감사했어요. <b>이런 내용은 목회자, 사역자분들이 많이 아셔야 해요.</b>”<cite>— 2기 수강생</cite></blockquote>
+        <blockquote class="rv">“목회의 현장에서 <b>실제적으로 사용할 수 있는 구체적인 방법</b>을 배우게 되어서 좋았습니다.”<cite>— 2기 수강생</cite></blockquote>
+        <blockquote class="rv"><span class="tag">2강 · 어디까지 맡길까</span><br>“설교를 AI의 도움으로 목사에게 맞춰서 해야 되며 <b>목사가 결정권과 주도권을 가져야 한다.</b>”<cite>— 2기 수강생이 남긴 한 줄</cite></blockquote>
+      </div>
+      <p class="vnote">※ 2기 1강(응답 7명)·2강(응답 1명) 피드백 설문에서 발췌했습니다(12월 16일 집계). 성함과 소속은 밝히지 않으며, 문장은 줄임표(…) 외에는 고치지 않았습니다.</p>
+
+      <div class="vcta rv"><p>다음 기수 소식, 먼저 받아 보시겠어요?</p><a href="tel:01097874906">이혜정 연구원께 문의 · 010-9787-4906</a></div>
+    </div>
+  </section>
 
   <!-- 참가비 -->
   <div class="price" id="price">
@@ -930,6 +1024,26 @@ footer{border-top:1px solid var(--line)}
     tr.addEventListener('scroll',upd,{passive:true});
     window.addEventListener('resize',upd); upd();
   }
+})();
+</script>
+
+<script>
+/* #voices: 스크롤하면 나타나고 숫자는 올라감 */
+(function(){
+  var sec=document.getElementById('voices'); if(!sec) return;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els=sec.querySelectorAll('.rv');
+  function count(b){
+    var to=parseFloat(b.getAttribute('data-count')),dec=+b.getAttribute('data-dec'),unit=b.querySelector('span');
+    var unitHTML=unit?unit.outerHTML:'',t0=null,dur=1100;
+    function step(t){ if(!t0)t0=t; var k=Math.min(1,(t-t0)/dur); k=1-Math.pow(1-k,3);
+      b.innerHTML=(to*k).toFixed(dec)+unitHTML; if(k<1) requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  }
+  if(reduce||!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in')}); return; }
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(!e.isIntersecting) return;
+    e.target.classList.add('in'); e.target.querySelectorAll('[data-count]').forEach(count); io.unobserve(e.target); }); },{threshold:.15});
+  els.forEach(function(e){io.observe(e)});
 })();
 </script>
 </body>
