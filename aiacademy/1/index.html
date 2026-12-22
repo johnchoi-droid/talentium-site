@@ -219,6 +219,19 @@ section{padding:100px 0}
 .person .role{margin-top:4px;font-size:14.5px;font-weight:500;color:var(--green-d)}
 .person p{margin-top:10px;font-size:14.5px;color:var(--sub)}
 
+/* 고봉익 대표 주요 실적 */
+.career{margin-top:20px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--green-d);padding:30px 30px 28px}
+.career h3{font-size:18px;font-weight:700;color:var(--head)}
+.career h3 small{margin-left:8px;font-size:14px;font-weight:400;color:var(--sub)}
+.career ul{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.career li{padding-left:18px;border-left:1px solid var(--line)}
+.career li b{display:block;font-size:30px;line-height:1.2;font-weight:700;color:var(--head);letter-spacing:-.02em}
+.career li b span{font-size:16px;margin-left:2px}
+.career li strong{display:block;margin-top:10px;font-size:15px;font-weight:700;color:var(--green-d)}
+.career li p{margin-top:4px;font-size:14px;line-height:1.7;color:var(--sub)}
+@media (max-width:1000px){.career ul{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.career{padding:24px 18px 22px}.career h3 small{display:block;margin:2px 0 0}.career ul{gap:22px 14px}.career li{padding-left:12px}.career li b{font-size:25px}}
+
 .pitch{margin-top:30px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;font-size:16px;color:var(--sub)}
 .pitch strong{color:var(--head);font-weight:700}
 
@@ -682,7 +695,7 @@ footer{border-top:1px solid var(--line)}
           <div>
             <h3>고봉익<small>대표</small></h3>
             <div class="role">TMD교육그룹 대표</div>
-            <p>과기정통부·NIA 등 공공 AI·디지털윤리 교육 수행, 경기도민 13만 명 AI 교육 · 전국 80여 개 미래교육센터 운영, 현대자동차·넥슨 협력</p>
+            <p>학교와 지자체, 기업과 함께 AI · 디지털윤리 · 미래교육 현장을 이끌고 있습니다.</p>
           </div>
         </div>
         <div class="person">
@@ -693,6 +706,15 @@ footer{border-top:1px solid var(--line)}
             <p>목회 현장에 맞춘 실습 과정 설계 및 진행</p>
           </div>
         </div>
+      </div>
+      <div class="career">
+        <h3>고봉익 대표가 걸어온 교육 현장<small>TMD교육그룹 주요 사업</small></h3>
+        <ul>
+          <li><b>13만<span>명</span></b><strong>경기도 AI 교육</strong><p>경기배움터에서 경기도민 대상 AI 교육 제공</p></li>
+          <li><b>17<span>개 시도</span></b><strong>디지털윤리 교육</strong><p>전국 학교에 전문 강사 파견, 유치원생부터 시니어까지 전 세대 콘텐츠 개발(NIA 위탁)</p></li>
+          <li><b>80<span>여 곳</span></b><strong>미래교육센터 운영</strong><p>서울 퓨처랩, 국립어린이청소년도서관 미꿈소를 비롯한 전국 체험 · 교육 공간</p></li>
+          <li><b>10<span>개국</span></b><strong>미래 모빌리티 학교</strong><p>현대자동차와 함께 국내 30개 중학교와 해외 10개국에서 교육</p></li>
+        </ul>
       </div>
       <p class="pitch">일반 AI 강의를 목회자용으로 옮긴 것이 아닙니다. <strong>주보와 심방일지로 실습하는, 목회 현장에 맞춰 새로 설계한 과정</strong>입니다.</p>
     </div>
