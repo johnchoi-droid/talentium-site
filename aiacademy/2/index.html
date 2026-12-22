@@ -533,6 +533,17 @@ footer{border-top:1px solid var(--line)}
 .vshift .row svg{width:22px;height:22px;stroke:var(--yellow);justify-self:center}
 .vshift .row strong{color:#fff;font-size:17px;line-height:1.6;font-weight:700}
 .vshift .row strong::before{content:"후";display:inline-block;margin-right:10px;font-size:12px;font-weight:700;color:#26282b;background:var(--yellow);padding:1px 7px}
+/* 실명 추천 (공개 동의하신 분만) */
+.vnamed{margin-top:56px}
+.vnamed h3{font-size:26px;line-height:1.4;font-weight:700;color:#fff;letter-spacing:-.02em}
+.vnamed .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:22px}
+.vnamed figure{margin:0;background:#fff;color:var(--sub);padding:30px 30px 24px;border-top:4px solid var(--yellow);display:flex;flex-direction:column}
+.vnamed blockquote{margin:0;flex:1}
+.vnamed blockquote strong{display:block;font-size:19px;line-height:1.65;font-weight:700;color:var(--head);letter-spacing:-.01em}
+.vnamed blockquote p{margin-top:12px;font-size:15.5px;line-height:1.85}
+.vnamed figcaption{margin-top:22px;padding-top:16px;border-top:1px solid #e6e6e6;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font-size:14.5px;color:var(--sub)}
+.vnamed figcaption b{font-size:18px;color:var(--head)}
+.vnamed figcaption i{margin-left:auto;font-style:normal;font-size:12px;font-weight:700;color:var(--green-d);border:1px solid var(--green-d);padding:1px 8px}
 .vquotes{margin-top:56px;columns:3;column-gap:18px}
 .vquotes blockquote{break-inside:avoid;margin:0 0 18px;background:#fff;color:var(--sub);padding:28px 26px 22px;font-size:15.5px;line-height:1.85;position:relative}
 .vquotes blockquote::before{content:"“";position:absolute;top:6px;right:18px;font-size:64px;line-height:1;color:var(--yellow);font-family:Georgia,serif}
@@ -565,6 +576,11 @@ footer{border-top:1px solid var(--line)}
   .vshift .row{grid-template-columns:1fr;gap:8px;padding:16px 18px}
   .vshift .row svg{transform:rotate(90deg);justify-self:start}
   .vquotes{columns:1}
+  .vnamed h3{font-size:21px}
+  .vnamed .grid{grid-template-columns:1fr;gap:14px}
+  .vnamed figure{padding:24px 20px 20px}
+  .vnamed blockquote strong{font-size:17px}
+  .vnamed blockquote p{font-size:15px}
   .voices .vcta p{font-size:17px}
 }
 
@@ -649,6 +665,17 @@ footer{border-top:1px solid var(--line)}
         <div><b data-count="86" data-dec="0">86<span>%</span></b><small>실습을 끝까지 따라 해 문서까지 완성</small></div>
       </div>
 
+      <!-- 실명 추천: 설문에서 「실명으로 공개해도 좋다」를 고르신 분만 (1기 전체 돌아보기 · 2기 2강 설문). 내려 달라고 하시면 해당 figure 를 지우고 배포 -->
+      <div class="vnamed" id="recommend">
+        <h3 class="rv">이름을 걸고 추천해 주셨습니다</h3>
+        <div class="grid">
+          <figure class="rv"><blockquote><strong>“바쁜 목회의 부담감을 줄이는 데 탁월한 강의였습니다.”</strong><p>“모든 목사님에게 친절하고 유용한 시간이 될 것입니다.”</p></blockquote><figcaption><b>주우규 담임목사</b><span>더블레싱처치</span><i>1기</i></figcaption></figure>
+          <figure class="rv"><blockquote><strong>“현대 목회 현장에서 반드시 필요한 아카데미입니다.”</strong><p>“AI를 통해 목회 전반적으로 도움을 받을 수 있어서 매우 큰 도움이 되었습니다. … 행정비서, 목양비서, 설교 피드백 프로그램 등을 통해 더욱 효과적인 목회가 될 것으로 기대됩니다.”</p></blockquote><figcaption><b>문엄산</b><span>군포중부교회 · 공동목회</span><i>2기</i></figcaption></figure>
+          <figure class="rv"><blockquote><strong>“AI를 알고, AI 시대에 어떻게 목회해야 할지 그 통찰력을 경험하는 귀한 세미나였습니다.”</strong><p>“AI가 가지고 있는 많은 문제점이 있고 두려움이 있죠. 그것을 넘어서지 못하면 일상이 된 성도들의 삶도 케어하지 못할 것이라고 생각을 합니다.”</p></blockquote><figcaption><b>조형래 담임목사</b><span>전인교회</span><i>1기</i></figcaption></figure>
+          <figure class="rv"><blockquote><strong>“내가 AI를, 스마트폰을 폴더폰용으로만 쓰듯 사용하고 있었구나 하는 생각이 들게 하는 강의입니다.”</strong><p>“설교 준비나 목양에서 AI 도움을 구체적으로 받아 본 적이 없었는데, 이렇게 세부적으로 도움받을 수 있다는 것을 알게 되어서 좋았습니다.”</p></blockquote><figcaption><b>김사라 전도사</b><span>말씀교회</span><i>2기</i></figcaption></figure>
+        </div>
+      </div>
+
       <div class="vshift">
         <h3 class="rv">1강 한 번으로 달라진 것</h3>
         <div class="row rv"><s>간단한 질문을 하고 답을 듣는 데만 쓰던 AI</s><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><strong>페르소나 · 맥락 · 요청 · 검증으로 일을 맡기는 AI</strong></div>
@@ -665,7 +692,7 @@ footer{border-top:1px solid var(--line)}
         <blockquote class="rv">“목회의 현장에서 <b>실제적으로 사용할 수 있는 구체적인 방법</b>을 배우게 되어서 좋았습니다.”<cite>— 2기 수강생</cite></blockquote>
         <blockquote class="rv"><span class="tag">2강 · 어디까지 맡길까</span><br>“설교를 AI의 도움으로 목사에게 맞춰서 해야 되며 <b>목사가 결정권과 주도권을 가져야 한다.</b>”<cite>— 2기 수강생이 남긴 한 줄</cite></blockquote>
       </div>
-      <p class="vnote">※ 2기 수강생들이 피드백 설문에 남겨 주신 목소리 중 일부를 옮겼습니다. 성함과 소속은 밝히지 않습니다.</p>
+      <p class="vnote">※ 1기·2기 수강생들이 설문에 남겨 주신 목소리 중 일부를 옮겼습니다. 성함과 소속은 실명 공개에 동의해 주신 분만 밝힙니다.</p>
 
       <div class="vcta rv"><p>다음 기수 소식, 먼저 받아 보시겠어요?</p><a href="tel:01097874906">이혜정 연구원께 문의 · 010-9787-4906</a></div>
     </div>
